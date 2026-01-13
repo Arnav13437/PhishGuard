@@ -1,0 +1,12 @@
+{
+    "name": "phishguard-frontend",
+    "version": "1.0.0",
+    "description": "PhishGuard AI - Premium Phishing Detection",
+    "private": true,
+    "scripts": {
+        "dev": "next dev",
+        "build": "next build",
+        "start": "next start",
+        "lint": "next lint"
+    }
+}
